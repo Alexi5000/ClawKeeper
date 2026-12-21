@@ -93,5 +93,9 @@
   "engines": {
     "bun": ">=1.0.0",
     "node": "^22.13.0 || >=24"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2",
+    "semver": "^7.8.6"
   }
 }
